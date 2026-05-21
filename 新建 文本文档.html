@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>查看明细 - ZZSM2701</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: "Microsoft YaHei", sans-serif;
+            background-color: #f8faff;
+        }
+        .table-header {
+            background-color: #e6f2ff;
+        }
+        .table-row {
+            background-color: #f0f7ff;
+        }
+    </style>
+</head>
+<body class="m-0 p-0">
+    <!-- 顶部导航栏 -->
+    <div class="bg-blue-500 text-white px-4 py-2 flex justify-between items-center">
+        <div class="text-sm">
+            <span>查看明细</span>
+            <span class="mx-1">></span>
+            <span>ZZSM2701</span>
+        </div>
+        <div class="text-sm flex items-center">
+            <span>模块主页</span>
+            <span class="mx-1">×</span>
+            <span>关闭</span>
+            <span class="ml-2">⚙</span>
+        </div>
+    </div>
+
+    <!-- 主要内容区域 -->
+    <div class="p-4">
+        <!-- 二维码 -->
+        <div class="mb-4">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=100x100&data=https://example.com" alt="二维码" class="w-24 h-24">
+        </div>
+
+        <!-- 链接 -->
+        <div class="mb-4">
+            <a href="#" class="text-blue-600 text-lg font-medium">质保书国家二级节点入口</a>
+        </div>
+
+        <!-- 表格容器 -->
+        <div class="border border-blue-200 rounded">
+            <!-- 表格 -->
+            <table class="w-full text-sm">
+                <thead>
+                    <tr class="table-header">
+                        <th class="border border-blue-200 px-2 py-1 font-normal text-center">制造单位</th>
+                        <th class="border border-blue-200 px-2 py-1 font-normal text-center">钢板号</th>
+                        <th class="border border-blue-200 px-2 py-1 font-normal text-center">钢种</th>
+                        <th class="border border-blue-200 px-2 py-1 font-normal text-center">重量</th>
+                        <th class="border border-blue-200 px-2 py-1 font-normal text-center">厚度</th>
+                        <th class="border border-blue-200 px-2 py-1 font-normal text-center">宽度</th>
+                        <th class="border border-blue-200 px-2 py-1 font-normal text-center">长度</th>
+                        <th class="border border-blue-200 px-2 py-1 font-normal text-center">炉号</th>
+                        <th class="border border-blue-200 px-2 py-1 font-normal text-center">交货状态</th>
+                        <th class="border border-blue-200 px-2 py-1 font-normal text-center">发货时间</th>
+                        <th class="border border-blue-200 px-2 py-1 font-normal text-center">
+                            <span class="inline-block">⇵</span>
+                            <span class="inline-block">⇔</span>
+                        </th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="table-row">
+                        <td class="border border-blue-200 px-2 py-1 text-center">湖南华菱湘潭钢铁有限公司</td>
+                        <td class="border border-blue-200 px-2 py-1 text-center">65409385100</td>
+                        <td class="border border-blue-200 px-2 py-1 text-center">Q345qD</td>
+                        <td class="border border-blue-200 px-2 py-1 text-center">10.464</td>
+                        <td class="border border-blue-200 px-2 py-1 text-center">30</td>
+                        <td class="border border-blue-200 px-2 py-1 text-center">4430</td>
+                        <td class="border border-blue-200 px-2 py-1 text-center">10030</td>
+                        <td class="border border-blue-200 px-2 py-1 text-center">C607551</td>
+                        <td class="border border-blue-200 px-2 py-1 text-center">TMCP</td>
+                        <td class="border border-blue-200 px-2 py-1 text-center">2026-04-12</td>
+                        <td class="border border-blue-200 px-2 py-1 text-center"></td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <!-- 空白区域 -->
+            <div class="h-80 bg-white"></div>
+        </div>
+    </div>
+</body>
+</html>
